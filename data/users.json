@@ -1,0 +1,23 @@
+[
+  {
+    "id": "f638f0e3-3968-458e-b6c8-d5fce6d8c63b",
+    "name": "anais lene",
+    "email": "aanaisuwizeye4@gmail.com",
+    "password": "123portifolio",
+    "createdAt": "2025-09-25T17:20:11.110Z"
+  },
+  {
+    "id": "77484d52-d81b-4146-a84c-6a4dc4de8cf1",
+    "name": "anais user",
+    "email": "anaisuwizeye4@gmail.com",
+    "password": "123user",
+    "createdAt": "2025-09-25T17:35:45.963Z"
+  },
+  {
+    "id": "47d532ef-aa13-4e9c-8f49-c2fa3aff6296",
+    "name": "new user",
+    "email": "anaiisuwizeye@gmail.com",
+    "password": "123new",
+    "createdAt": "2025-09-25T17:40:49.955Z"
+  }
+]
